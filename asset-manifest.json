@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/daily-goals-tracker/static/css/main.2bc497e9.css",
+    "main.js": "/daily-goals-tracker/static/js/main.80adb1a2.js",
+    "static/js/453.4463388e.chunk.js": "/daily-goals-tracker/static/js/453.4463388e.chunk.js",
+    "index.html": "/daily-goals-tracker/index.html",
+    "main.2bc497e9.css.map": "/daily-goals-tracker/static/css/main.2bc497e9.css.map",
+    "main.80adb1a2.js.map": "/daily-goals-tracker/static/js/main.80adb1a2.js.map",
+    "453.4463388e.chunk.js.map": "/daily-goals-tracker/static/js/453.4463388e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2bc497e9.css",
+    "static/js/main.80adb1a2.js"
+  ]
+}
